@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mastrading-eg.github.io/phone-accessories/sitemap.xml
